@@ -1,0 +1,51 @@
+# 🔹 Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🔹 Virtual environment
+rag_env/
+venv/
+env/
+.venv/
+
+# 🔹 Environment variables (VERY IMPORTANT)
+.env
+
+# 🔹 ChromaDB (vector database files)
+chroma_db/
+
+# 🔹 OS files
+.DS_Store
+Thumbs.db
+
+# 🔹 IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 🔹 Logs
+*.log
+
+# 🔹 Temporary files
+*.tmp
+*.bak
+
+# 🔹 Streamlit cache
+.streamlit/
+
+# 🔹 Model / embeddings cache (optional but recommended)
+.cache/
+huggingface/
+
+# 🔹 Jupyter Notebook checkpoints (if used)
+.ipynb_checkpoints/
+
+# 🔹 Large data files (optional)
+*.csv
+*.xlsx
+
+# 🔹 PDFs (optional - include ONLY if required)
+# data/*.pdf
